@@ -10,7 +10,7 @@ plus mapping, navigation, and exploration.
 Bring up the simulator, boot Robonix against it, and drive the robot from
 `rbnx chat` with requests like `go to room 101`, `what can you see?`, or
 `explore the office`. This is the deployment the
-[Robonix quickstart](https://robonix-book.syswonder.org/getting-started/quickstart)
+[Robonix quickstart](https://book.robonix.ai/getting-started/quickstart)
 walks through, and the fastest way to see the system work before putting it on
 a physical body.
 
